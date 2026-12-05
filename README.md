@@ -17,6 +17,12 @@ Plateforme e-commerce fullstack : une boutique pour les clients, un espace d'adm
 - Messagerie client ↔ vendeur (service client)
 - E-mails transactionnels (vérification, reçus)
 
+## Aperçu
+
+![Boutique](docs/boutique.png)
+![Panier](docs/panier.png)
+![Administration](docs/admin.png)
+
 ## Technologies
 
 - **Frontend** : React (applications client et admin)
