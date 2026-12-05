@@ -1,12 +1,29 @@
 # eCommerceProject
 
-## Description
-Projet eCommerce React fullstack comprenant :
-- **Admin** : interface de gestion
-- **Client** : interface utilisateur
-- **Server** : backend avec API
+Plateforme e-commerce fullstack : une boutique pour les clients, un espace d'administration pour le vendeur et une API Express.
 
-Ce projet permet la gestion complète d’un eCommerce : produits, commandes, utilisateurs, etc.
+🔗 **Démo en ligne** : https://ecommerce-demo-dsvj.onrender.com/
+🔗 **Administration** : https://ecommerce-demo-dsvj.onrender.com/admin/
+
+> La démo tourne sur l'offre gratuite de Render : le premier chargement peut prendre environ une minute.
+
+## Fonctionnalités
+
+- Catalogue de produits, panier et commandes
+- Paiement en ligne (KkiaPay et FedaPay, avec confirmation par webhook)
+- Authentification des clients (e-mail et connexion Google via Firebase)
+- Espace d'administration : produits, commandes, utilisateurs
+- Identité de la boutique configurable (nom, logos, bandeau promotionnel)
+- Messagerie client ↔ vendeur (service client)
+- E-mails transactionnels (vérification, reçus)
+
+## Technologies
+
+- **Frontend** : React (applications client et admin)
+- **Backend** : Node.js, Express
+- **Base de données** : MongoDB (Mongoose)
+- **Services** : Cloudinary (images), Firebase (authentification), SMTP
+- **Déploiement** : Docker, Nginx, Render
 
 ## Structure du projet
 ```
